@@ -1,4 +1,4 @@
-const folderName = (new File($.fileName)).parent.toString();
+var folderName = (new File($.fileName)).parent.toString();
 var iconRight = File(folderName + '/assets/icon1.png');
 var iconLeft = File(folderName + '/assets/icon2.png');
 var iconTopLeft = File(folderName + '/assets/icon3.png');
